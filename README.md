@@ -178,3 +178,11 @@ UTSGrafika/
 ---
 
 *Dibuat sebagai laporan UTS mata kuliah Grafika Komputer.*
+
+---
+
+## Preview Animasi
+
+![Demo Animasi Robot Pemindah Barang](assets/demo.gif)
+
+---
