@@ -167,8 +167,16 @@ UTSGrafika/
 - Animasi berjalan penuh otomatis tanpa kontrol keyboard; hanya event *quit* (menutup jendela) yang diproses.
 
 ---
+## G. Video Penjelasan & Demonstrasi
 
-## Preview Animasi
+| Jenis Video | Link | Deskripsi |
+|---|---|---|
+| **Video Penjelasan dan Demonstrasi Hasil** | [Tonton video penjelasan](https://youtu.be/bDX3AFkKzOc) | Penjelasan singkat mengenai konsep grafika komputer yang dipakai (algoritma DDA, Midpoint Circle, Scanline Fill, transformasi geometri), penerapan Inverse Kinematics 2D dan hasil dari project|
+
+> Ganti `ISI_LINK_VIDEO_PENJELASAN` dan `ISI_LINK_VIDEO_DEMONSTRASI` dengan URL video (YouTube/Google Drive) yang sebenarnya.
+
+---
+## HH. Preview Animasi
 Demo hasil project dangan format GIF <br>
 ![Demo Animasi Robot Pemindah Barang](assets/demo.gif)
 
