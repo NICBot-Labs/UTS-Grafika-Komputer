@@ -1,5 +1,11 @@
 # Laporan Proyek Grafika Komputer
 
+**Nama:** M Niko Nur Cahyono
+**NIM:** 2555201014
+**Mata Kuliah:** Grafika Komputer (UTS)
+
+---
+
 ## a. Judul Proyek
 
 **Robot Pemindah Barang di Industri (Automated Pick & Place Robot)**
