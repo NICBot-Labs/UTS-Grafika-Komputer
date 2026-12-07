@@ -169,7 +169,7 @@ UTSGrafika/
 ---
 
 ## Preview Animasi
-Demo hasil project dangan format GIF
+Demo hasil project dangan format GIF <br>
 ![Demo Animasi Robot Pemindah Barang](assets/demo.gif)
 
 ---
