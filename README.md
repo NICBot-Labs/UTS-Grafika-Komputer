@@ -162,22 +162,9 @@ UTSGrafika/
 2. Klik kanan di editor → **Run 'main'** (atau tekan **`Ctrl + Shift + F10`**).
 3. Animasi robot langsung berjalan otomatis. Klik **⏹ Stop** atau tutup jendela untuk berhenti.
 
-#### 6. Troubleshooting
-
-| Masalah | Solusi |
-|---|---|
-| `ModuleNotFoundError: No module named 'pygame'` | Pastikan `pip install pygame` dijalankan pada interpreter/venv yang aktif. |
-| `FileNotFoundError: ... assets/...` | Pastikan **Working directory** = folder `UTSGrafika` dan folder `assets/` tidak dipindah. |
-| Jendela langsung tertutup | Jalankan dengan **Run**, bukan lewat Python Console interaktif. |
-| Python tidak terdeteksi | Ulangi langkah pengaturan interpreter. |
-
 ### Catatan
 - Pastikan folder `assets/` berada di lokasi yang sama dengan `main.py`. Jika `lights.png` tidak ditemukan, program tetap berjalan memakai lampu prosedural sebagai fallback.
 - Animasi berjalan penuh otomatis tanpa kontrol keyboard; hanya event *quit* (menutup jendela) yang diproses.
-
----
-
-*Dibuat sebagai laporan UTS mata kuliah Grafika Komputer.*
 
 ---
 
