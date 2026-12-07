@@ -132,6 +132,7 @@ def midpoint_circle(surface, center, radius, color, filled=False):
         for row, half_width in spans.items():
             dda_line(surface, (cx - half_width, row),
                      (cx + half_width, row), color)
+            
 def scanline_fill_polygon(surface, points, color):
     """Mengisi poligon dengan algoritma Scanline Polygon Fill."""
     vertices = [(float(p[0]), float(p[1])) for p in points]
